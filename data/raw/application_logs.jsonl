@@ -1,0 +1,300 @@
+{"timestamp": "2026-12-13T20:05:02.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 382, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:04.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 221, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:06.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 107, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:08.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 384, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:10.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 102, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:12.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 167, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:14.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 327, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:16.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 193, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:18.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 315, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:20.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 210, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:22.674821+00:00", "service": "inventory", "level": "INFO", "message": "Inventory updated", "latency_ms": 85, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:24.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 127, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:26.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 55, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:28.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 359, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:30.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 222, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:32.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 139, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:34.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 200, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:36.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 171, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:38.674821+00:00", "service": "database", "level": "WARNING", "message": "Inventory updated", "latency_ms": 313, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:40.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 378, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:42.674821+00:00", "service": "authentication", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 270, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:44.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "API request completed", "latency_ms": 329, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:46.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 300, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:48.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 182, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:50.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 216, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:52.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 249, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:54.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 164, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:56.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 117, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:05:58.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 113, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:00.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 58, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:02.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 110, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:04.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 155, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:06.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 338, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:08.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 312, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:10.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 164, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:12.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 94, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:14.674821+00:00", "service": "authentication", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 203, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:16.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 296, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:18.674821+00:00", "service": "authentication", "level": "INFO", "message": "Database query executed", "latency_ms": 219, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:20.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 84, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:22.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 259, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:24.674821+00:00", "service": "payment", "level": "WARNING", "message": "Request processed successfully", "latency_ms": 113, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:26.674821+00:00", "service": "authentication", "level": "WARNING", "message": "API request completed", "latency_ms": 155, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:28.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 196, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:30.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 149, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:32.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 311, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:34.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 168, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:36.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 310, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:38.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 93, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:40.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 81, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:42.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 311, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:44.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 80, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:46.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 86, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:48.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 143, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:50.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 299, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:52.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 62, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:54.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 124, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:56.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 380, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:06:58.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 96, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:00.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 238, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:02.674821+00:00", "service": "authentication", "level": "INFO", "message": "Database query executed", "latency_ms": 303, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:04.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 72, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:06.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 203, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:08.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 117, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:10.674821+00:00", "service": "authentication", "level": "INFO", "message": "Database query executed", "latency_ms": 211, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:12.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 72, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:14.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 150, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:16.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 225, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:18.674821+00:00", "service": "database", "level": "INFO", "message": "Database query executed", "latency_ms": 236, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:20.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 123, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:22.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Request processed successfully", "latency_ms": 205, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:24.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Request processed successfully", "latency_ms": 213, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:26.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 291, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:28.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 273, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:30.674821+00:00", "service": "inventory", "level": "INFO", "message": "Inventory updated", "latency_ms": 143, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:32.674821+00:00", "service": "database", "level": "INFO", "message": "Database query executed", "latency_ms": 383, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:34.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 327, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:36.674821+00:00", "service": "payment", "level": "WARNING", "message": "User authenticated successfully", "latency_ms": 126, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:38.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 120, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:40.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 204, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:42.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Inventory updated", "latency_ms": 323, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:44.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 216, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:46.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 128, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:48.674821+00:00", "service": "authentication", "level": "WARNING", "message": "Inventory updated", "latency_ms": 303, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:50.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 360, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:52.674821+00:00", "service": "database", "level": "INFO", "message": "API request completed", "latency_ms": 291, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:54.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 286, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:56.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 239, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:07:58.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 169, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:00.674821+00:00", "service": "database", "level": "INFO", "message": "API request completed", "latency_ms": 112, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:02.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 377, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:04.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 132, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:06.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 252, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:08.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 333, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:10.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 198, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:12.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 197, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:14.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "API request completed", "latency_ms": 105, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:16.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 271, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:18.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 283, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:20.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Inventory updated", "latency_ms": 110, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:22.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 150, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:24.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 247, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:26.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 304, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:28.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 238, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:30.674821+00:00", "service": "database", "level": "INFO", "message": "Database query executed", "latency_ms": 145, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:32.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 383, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:34.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 116, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:36.674821+00:00", "service": "database", "level": "INFO", "message": "API request completed", "latency_ms": 313, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:38.674821+00:00", "service": "inventory", "level": "INFO", "message": "Inventory updated", "latency_ms": 315, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:40.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 92, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:42.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 138, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:44.674821+00:00", "service": "authentication", "level": "WARNING", "message": "Inventory updated", "latency_ms": 113, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:46.674821+00:00", "service": "database", "level": "INFO", "message": "Database query executed", "latency_ms": 187, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:48.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 364, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:50.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 384, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:52.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 229, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:54.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 177, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:56.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 259, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:08:58.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 126, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:09:00.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 304, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:09:02.674821+00:00", "service": "payment", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 1341, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:04.674821+00:00", "service": "payment", "level": "ERROR", "message": "API request failed", "latency_ms": 3019, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:06.674821+00:00", "service": "authentication", "level": "ERROR", "message": "Service response timeout", "latency_ms": 1438, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:08.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 3059, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:10.674821+00:00", "service": "database", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 2321, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:12.674821+00:00", "service": "inventory", "level": "WARNING", "message": "Memory allocation error", "latency_ms": 1590, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:14.674821+00:00", "service": "api_gateway", "level": "WARNING", "message": "API request failed", "latency_ms": 1299, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:16.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 2885, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:18.674821+00:00", "service": "database", "level": "WARNING", "message": "Service response timeout", "latency_ms": 3081, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:20.674821+00:00", "service": "payment", "level": "ERROR", "message": "Service response timeout", "latency_ms": 1755, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:22.674821+00:00", "service": "database", "level": "WARNING", "message": "Payment service unavailable", "latency_ms": 3101, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:24.674821+00:00", "service": "authentication", "level": "WARNING", "message": "Payment service unavailable", "latency_ms": 2646, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:26.674821+00:00", "service": "inventory", "level": "WARNING", "message": "API request failed", "latency_ms": 3214, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:28.674821+00:00", "service": "inventory", "level": "ERROR", "message": "Service response timeout", "latency_ms": 2484, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:30.674821+00:00", "service": "inventory", "level": "WARNING", "message": "Memory allocation error", "latency_ms": 1504, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:32.674821+00:00", "service": "inventory", "level": "WARNING", "message": "API request failed", "latency_ms": 2644, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:34.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 1274, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:36.674821+00:00", "service": "authentication", "level": "ERROR", "message": "Service response timeout", "latency_ms": 2050, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:38.674821+00:00", "service": "authentication", "level": "ERROR", "message": "Memory allocation error", "latency_ms": 3247, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:40.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 3277, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:42.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "API request failed", "latency_ms": 1420, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:44.674821+00:00", "service": "payment", "level": "ERROR", "message": "Service response timeout", "latency_ms": 3179, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:46.674821+00:00", "service": "api_gateway", "level": "WARNING", "message": "Service response timeout", "latency_ms": 2307, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:48.674821+00:00", "service": "api_gateway", "level": "WARNING", "message": "API request failed", "latency_ms": 2648, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:50.674821+00:00", "service": "database", "level": "ERROR", "message": "Memory allocation error", "latency_ms": 3462, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:52.674821+00:00", "service": "database", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 3072, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:54.674821+00:00", "service": "api_gateway", "level": "WARNING", "message": "Service response timeout", "latency_ms": 2112, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:56.674821+00:00", "service": "payment", "level": "ERROR", "message": "API request failed", "latency_ms": 3333, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:09:58.674821+00:00", "service": "payment", "level": "ERROR", "message": "API request failed", "latency_ms": 1538, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:00.674821+00:00", "service": "payment", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 2926, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:02.674821+00:00", "service": "payment", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 2914, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:04.674821+00:00", "service": "database", "level": "WARNING", "message": "Service response timeout", "latency_ms": 2319, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:06.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "Memory allocation error", "latency_ms": 1434, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:08.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "API request failed", "latency_ms": 2464, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:10.674821+00:00", "service": "payment", "level": "ERROR", "message": "API request failed", "latency_ms": 2991, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:12.674821+00:00", "service": "payment", "level": "ERROR", "message": "API request failed", "latency_ms": 1779, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:14.674821+00:00", "service": "authentication", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 1541, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:16.674821+00:00", "service": "database", "level": "WARNING", "message": "API request failed", "latency_ms": 1968, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:18.674821+00:00", "service": "payment", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 2379, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:20.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 2014, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:22.674821+00:00", "service": "database", "level": "ERROR", "message": "API request failed", "latency_ms": 1469, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:24.674821+00:00", "service": "payment", "level": "WARNING", "message": "API request failed", "latency_ms": 1384, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:26.674821+00:00", "service": "payment", "level": "ERROR", "message": "API request failed", "latency_ms": 2829, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:28.674821+00:00", "service": "database", "level": "WARNING", "message": "Service response timeout", "latency_ms": 2082, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:30.674821+00:00", "service": "api_gateway", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 2251, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:32.674821+00:00", "service": "inventory", "level": "ERROR", "message": "Payment service unavailable", "latency_ms": 2355, "status_code": 504, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:34.674821+00:00", "service": "inventory", "level": "ERROR", "message": "Service response timeout", "latency_ms": 1289, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:36.674821+00:00", "service": "inventory", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 1210, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:38.674821+00:00", "service": "authentication", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 1366, "status_code": 503, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:40.674821+00:00", "service": "payment", "level": "ERROR", "message": "Database connection timeout", "latency_ms": 1979, "status_code": 500, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:42.674821+00:00", "service": "inventory", "level": "WARNING", "message": "Service response timeout", "latency_ms": 2726, "status_code": 502, "synthetic_anomaly": true}
+{"timestamp": "2026-12-13T20:10:44.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 129, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:10:46.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 333, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:10:48.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 328, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:10:50.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 190, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:10:52.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "API request completed", "latency_ms": 293, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:10:54.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 122, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:10:56.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 290, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:10:58.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 84, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:00.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 306, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:02.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Inventory updated", "latency_ms": 77, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:04.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 247, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:06.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 255, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:08.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 141, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:10.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 304, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:12.674821+00:00", "service": "database", "level": "INFO", "message": "Database query executed", "latency_ms": 58, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:14.674821+00:00", "service": "database", "level": "WARNING", "message": "Database query executed", "latency_ms": 256, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:16.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 230, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:18.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 335, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:20.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 298, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:22.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 77, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:24.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 145, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:26.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 242, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:28.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 54, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:30.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 175, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:32.674821+00:00", "service": "authentication", "level": "INFO", "message": "Database query executed", "latency_ms": 380, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:34.674821+00:00", "service": "database", "level": "INFO", "message": "Database query executed", "latency_ms": 66, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:36.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 58, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:38.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 270, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:40.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 247, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:42.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 294, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:44.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 175, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:46.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 343, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:48.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 174, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:50.674821+00:00", "service": "authentication", "level": "WARNING", "message": "API request completed", "latency_ms": 267, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:52.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 377, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:54.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 253, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:56.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 243, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:11:58.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 312, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:00.674821+00:00", "service": "authentication", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 347, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:02.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 54, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:04.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 145, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:06.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 299, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:08.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 269, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:10.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 51, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:12.674821+00:00", "service": "authentication", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 227, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:14.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 242, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:16.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 295, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:18.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 214, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:20.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "API request completed", "latency_ms": 209, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:22.674821+00:00", "service": "authentication", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 211, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:24.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Inventory updated", "latency_ms": 343, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:26.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 358, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:28.674821+00:00", "service": "database", "level": "WARNING", "message": "User authenticated successfully", "latency_ms": 279, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:30.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 368, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:32.674821+00:00", "service": "database", "level": "INFO", "message": "Request processed successfully", "latency_ms": 350, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:34.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 243, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:36.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 54, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:38.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 287, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:40.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 275, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:42.674821+00:00", "service": "database", "level": "INFO", "message": "Database query executed", "latency_ms": 138, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:44.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 174, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:46.674821+00:00", "service": "authentication", "level": "WARNING", "message": "User authenticated successfully", "latency_ms": 91, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:48.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 94, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:50.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 306, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:52.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 212, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:54.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 220, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:56.674821+00:00", "service": "authentication", "level": "INFO", "message": "Request processed successfully", "latency_ms": 82, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:12:58.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Inventory updated", "latency_ms": 193, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:00.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 228, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:02.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 399, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:04.674821+00:00", "service": "authentication", "level": "INFO", "message": "Inventory updated", "latency_ms": 376, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:06.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 230, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:08.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "API request completed", "latency_ms": 233, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:10.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Request processed successfully", "latency_ms": 246, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:12.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 296, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:14.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 131, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:16.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 120, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:18.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 309, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:20.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 202, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:22.674821+00:00", "service": "inventory", "level": "INFO", "message": "Inventory updated", "latency_ms": 280, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:24.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 89, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:26.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 354, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:28.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 95, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:30.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "API request completed", "latency_ms": 72, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:32.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 113, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:34.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Inventory updated", "latency_ms": 186, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:36.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 92, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:38.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 394, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:40.674821+00:00", "service": "inventory", "level": "INFO", "message": "Inventory updated", "latency_ms": 372, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:42.674821+00:00", "service": "inventory", "level": "WARNING", "message": "User authenticated successfully", "latency_ms": 134, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:44.674821+00:00", "service": "payment", "level": "INFO", "message": "Request processed successfully", "latency_ms": 118, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:46.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 318, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:48.674821+00:00", "service": "inventory", "level": "INFO", "message": "Inventory updated", "latency_ms": 138, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:50.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Request processed successfully", "latency_ms": 90, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:52.674821+00:00", "service": "inventory", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 359, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:54.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 362, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:56.674821+00:00", "service": "authentication", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 123, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:13:58.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 380, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:00.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 305, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:02.674821+00:00", "service": "payment", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 217, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:04.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 392, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:06.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 101, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:08.674821+00:00", "service": "payment", "level": "INFO", "message": "Database query executed", "latency_ms": 246, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:10.674821+00:00", "service": "payment", "level": "INFO", "message": "API request completed", "latency_ms": 184, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:12.674821+00:00", "service": "inventory", "level": "INFO", "message": "API request completed", "latency_ms": 103, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:14.674821+00:00", "service": "database", "level": "INFO", "message": "Inventory updated", "latency_ms": 166, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:16.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 333, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:18.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 393, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:20.674821+00:00", "service": "inventory", "level": "INFO", "message": "Request processed successfully", "latency_ms": 93, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:22.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 374, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:24.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 279, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:26.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 220, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:28.674821+00:00", "service": "authentication", "level": "WARNING", "message": "API request completed", "latency_ms": 137, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:30.674821+00:00", "service": "authentication", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 241, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:32.674821+00:00", "service": "authentication", "level": "INFO", "message": "Database query executed", "latency_ms": 266, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:34.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 309, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:36.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 98, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:38.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 96, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:40.674821+00:00", "service": "database", "level": "INFO", "message": "User authenticated successfully", "latency_ms": 92, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:42.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 105, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:44.674821+00:00", "service": "inventory", "level": "INFO", "message": "Database query executed", "latency_ms": 225, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:46.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Request processed successfully", "latency_ms": 50, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:48.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 294, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:50.674821+00:00", "service": "payment", "level": "INFO", "message": "Inventory updated", "latency_ms": 192, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:52.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "API request completed", "latency_ms": 71, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:54.674821+00:00", "service": "database", "level": "INFO", "message": "API request completed", "latency_ms": 396, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:56.674821+00:00", "service": "api_gateway", "level": "INFO", "message": "Database query executed", "latency_ms": 263, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:14:58.674821+00:00", "service": "authentication", "level": "INFO", "message": "API request completed", "latency_ms": 52, "status_code": 200, "synthetic_anomaly": false}
+{"timestamp": "2026-12-13T20:15:00.674821+00:00", "service": "authentication", "level": "WARNING", "message": "Database query executed", "latency_ms": 308, "status_code": 200, "synthetic_anomaly": false}
